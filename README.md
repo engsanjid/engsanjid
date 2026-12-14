@@ -23,7 +23,7 @@ to create efficient and impactful digital solutions.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50"/>
 </p>
 
-#### 🌐 Web Development
+#### 🎨 Frontend
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50"/>
@@ -32,18 +32,24 @@ to create efficient and impactful digital solutions.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50"/>
 </p>
 
-#### 🛠️ Backend Development
+<p align="center"><b>Also:</b> DaisyUI • TanStack Query</p>
+
+#### 🛠️ Backend
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="50"/>
+</p>
+
+<p align="center"><b>Also:</b> REST APIs • JWT • Firebase Authentication</p>
+
+#### 🗄️ Database
+<p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" height="50"/>
 </p>
-
-<p align="center"><b>Also:</b> DaisyUI • REST APIs • JWT • TanStack Query • Firebase Authentication</p>
 
 #### ⚙️ Tools & Editors
 <p align="center">
@@ -65,16 +71,16 @@ to create efficient and impactful digital solutions.
 ---
 
 ### 🌱 Currently Learning
-- Algorithms & DSA
-- Full Stack Development
+- AI Integration & LLM APIs
+- Advanced Full Stack Development
 
 ---
 
 ### 💡 What I'm Up To
 - 🔭 Actively building and improving full-stack projects.
-- 🌱 Learning advanced **Java** and preparing for **Full-Stack Development**
+- 🌱 Learning **AI integration** — adding LLM-powered features to web apps
 - 🤝 Actively engaging with the developer community for learning and collaboration
-- 📚 Practicing DSA to sharpen problem-solving skills
+- 🤖 Exploring AI tools and agents in my development workflow
 
 ---
 
